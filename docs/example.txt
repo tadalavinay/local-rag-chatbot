@@ -1,0 +1,17 @@
+Artificial Intelligence and Machine Learning Overview
+
+This document provides an overview of AI and ML concepts for the RAG chatbot system.
+
+Key Concepts:
+
+1. Artificial Intelligence (AI): The simulation of human intelligence in machines
+2. Machine Learning (ML): A subset of AI that enables systems to learn from data
+3. Deep Learning: A subset of ML using neural networks with multiple layers
+
+Applications:
+- Natural Language Processing (NLP)
+- Computer Vision
+- Speech Recognition
+- Recommendation Systems
+
+The RAG chatbot you're using leverages these technologies to provide intelligent responses based on your documents.

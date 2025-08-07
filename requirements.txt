@@ -1,0 +1,11 @@
+llama-index==0.10.30
+llama-index-embeddings-ollama==0.1.2
+llama-index-llms-ollama==0.1.2
+llama-index-readers-file==0.1.5
+llama-index-vector-stores-chroma==0.1.6
+pypdf2==3.0.1
+python-docx==0.8.11
+chromadb==0.4.24
+ollama==0.1.7
+tqdm==4.66.2
+colorama==0.4.6
